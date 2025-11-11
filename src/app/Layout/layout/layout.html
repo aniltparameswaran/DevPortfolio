@@ -1,0 +1,76 @@
+<header id="header" class="header d-flex flex-column justify-content-center">
+  <i class="header-toggle d-xl-none bi bi-list"></i>
+
+  <nav id="navmenu" class="navmenu">
+    <ul>
+      <li>
+        <a
+          routerLink="/home"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          <i class="bi bi-house navicon"></i><span>Home</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          routerLink="/about"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          <i class="bi bi-person navicon"></i><span>About</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          routerLink="/contact"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          <i class="bi bi-envelope navicon"></i><span>Contact</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main class="main">
+  <router-outlet></router-outlet>
+</main>
+
+<footer id="footer" class="footer position-relative light-background">
+  <div class="container">
+    <h3 class="sitename">Anil P</h3>
+    <p>
+      I’m a passionate Software Engineer specializing in building efficient,
+      scalable, and user-friendly applications. <br />I love turning ideas into
+      reality through clean code, modern technologies, and creative
+      problem-solving.
+    </p>
+
+    <div class="social-links d-flex justify-content-center">
+      <a
+        href="https://www.instagram.com/_anil_p_7___?igsh=eHdjOHByMzNoYmRq&utm_source=qr"
+        ><i class="bi bi-instagram"></i
+      ></a>
+      <a href="https://wa.me/+918606124564"><i class="bi bi-whatsapp"></i></a>
+      <a
+        href="https://www.linkedin.com/in/anil-p-543760190?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+        ><i class="bi bi-linkedin"></i
+      ></a>
+      <a
+        href="https://teams.microsoft.com/l/chat/0/0?users=aniltparameswaran24@gmail.com"
+        ><i class="bi bi-microsoft-teams"></i
+      ></a>
+    </div>
+    <div class="container">
+      <div class="copyright">
+        <span>Copyright</span>
+        <strong class="px-1 sitename">Anil p</strong>
+        <span>All Rights Reserved</span>
+      </div>
+    </div>
+  </div>
+</footer>

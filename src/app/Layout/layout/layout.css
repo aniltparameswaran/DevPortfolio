@@ -1,0 +1,9 @@
+.navmenu a.active {
+    color: #0d6efd;
+    /* Bootstrap primary color */
+    font-weight: 600;
+}
+
+.navmenu a.active i {
+    color: #0d6efd;
+}
